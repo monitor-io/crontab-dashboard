@@ -172,7 +172,7 @@ function Sidebar({ isDark, toggleTheme }) {
             <div className="px-4 py-2">
               <div className="flex items-center justify-between">
                 <a
-                  href="https://github.com/cronitorio/crontab-dashboard"
+                  href="https://github.com/monitor-io/crontab-dashboard"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300"

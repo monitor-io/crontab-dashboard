@@ -358,4 +358,4 @@ You can configure persistent rules that guide how your AI tool interacts with th
 For issues or questions:
 - Check the [Cronitor documentation](https://cronitor.io/docs)
 - Review the [MCP specification](https://modelcontextprotocol.io)
-- Open an issue on the [Crontab Guru Dashboard GitHub repository](https://github.com/cronitorio/crontab-dashboard)
+- Open an issue on the [Crontab Guru Dashboard GitHub repository](https://github.com/monitor-io/crontab-dashboard)

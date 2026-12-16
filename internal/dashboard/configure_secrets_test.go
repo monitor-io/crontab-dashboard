@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/cronitorio/crontab-dashboard/internal/testutil"
+	"github.com/monitor-io/crontab-dashboard/internal/testutil"
 	"github.com/spf13/viper"
 )
 

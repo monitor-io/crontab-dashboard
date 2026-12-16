@@ -1,6 +1,6 @@
 services:
   crontab-guru:
-    image: ghcr.io/cronitorio/crontab-dashboard:latest
+    image: ghcr.io/monitor-io/crontab-dashboard:latest
     environment:
       CRONITOR_DASH_USER: ${CRONITOR_DASH_USER:?Set CRONITOR_DASH_USER}
       CRONITOR_DASH_PASS: ${CRONITOR_DASH_PASS:?Set CRONITOR_DASH_PASS}
