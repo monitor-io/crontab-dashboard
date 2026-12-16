@@ -150,7 +150,7 @@ func performUpdate(status *UpdateStatus) error {
 }
 
 func getLatestRelease() (*GithubRelease, error) {
-	resp, err := releaseHTTPClient.Get("https://api.github.com/repos/cronitorio/crontab-dashboard/releases/latest")
+	resp, err := releaseHTTPClient.Get("https://api.github.com/repos/monitor-io/crontab-dashboard/releases/latest")
 	if err != nil {
 		return nil, err
 	}

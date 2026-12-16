@@ -42,7 +42,7 @@ var RootCmd = &cobra.Command{
 	Short: shortDescription(Version),
 	Long: shortDescription(Version) + `
 
-Self-hosted Crontab Guru Dashboard. See https://github.com/cronitorio/crontab-dashboard.`,
+Self-hosted Crontab Guru Dashboard. See https://github.com/monitor-io/crontab-dashboard.`,
 }
 
 // Execute adds all child commands to the root command and sets flags appropriately.

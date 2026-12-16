@@ -2,7 +2,7 @@ package main
 
 import (
 	"embed"
-	"github.com/cronitorio/crontab-dashboard/internal/dashboard"
+	"github.com/monitor-io/crontab-dashboard/internal/dashboard"
 )
 
 //go:embed web/static

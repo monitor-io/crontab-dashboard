@@ -15,7 +15,7 @@ RUN go mod download
 COPY main.go ./
 COPY internal/ ./internal/
 COPY --from=web /app/web/static ./web/static
-RUN CGO_ENABLED=0 GOOS=${TARGETOS:-linux} GOARCH=$TARGETARCH go build -trimpath -ldflags "-s -w -X github.com/cronitorio/crontab-dashboard/internal/dashboard.Version=$VERSION" -o /out/crontab-dashboard .
+RUN CGO_ENABLED=0 GOOS=${TARGETOS:-linux} GOARCH=$TARGETARCH go build -trimpath -ldflags "-s -w -X github.com/monitor-io/crontab-dashboard/internal/dashboard.Version=$VERSION" -o /out/crontab-dashboard .
 COPY CLI_VERSION CLI_REPOSITORY ./
 COPY scripts/fetch-cli.sh ./scripts/
 RUN apk add --no-cache curl && ./scripts/fetch-cli.sh "linux_$TARGETARCH" /out/cronitor

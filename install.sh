@@ -1,7 +1,7 @@
 #!/bin/sh
 # Installs a versioned dashboard + private CLI bundle. Run as the intended owner.
 set -eu
-repository=${DASHBOARD_REPOSITORY:-cronitorio/crontab-dashboard}
+repository=${DASHBOARD_REPOSITORY:-monitor-io/crontab-dashboard}
 version=${DASHBOARD_VERSION:-}
 prefix=${INSTALL_DIR:-/usr/local/bin}
 case "$(uname -s)" in Linux) platform=linux ;; Darwin) platform=darwin ;; *) echo 'Supported systems: Linux and macOS' >&2; exit 1 ;; esac

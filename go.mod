@@ -1,4 +1,4 @@
-module github.com/cronitorio/crontab-dashboard
+module github.com/monitor-io/crontab-dashboard
 
 go 1.26.2
 

@@ -9,7 +9,7 @@ Its frontend, server, authentication, MCP integration, and releases live here.
 
 ## Install
 
-Download `install.sh` from a [published release](https://github.com/cronitorio/crontab-dashboard/releases),
+Download `install.sh` from a [published release](https://github.com/monitor-io/crontab-dashboard/releases),
 inspect it, then run it as the intended installation owner:
 
 ```sh
